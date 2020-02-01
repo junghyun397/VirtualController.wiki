@@ -21,7 +21,7 @@ vJoy는 Windows용 가상 조이스틱 드라이버 입니다. VFT Flight Thrott
 VJoy는 기본 설정에서 3개의 축과 30개의 버튼만을 지원 합니다. 하지만 VFT Flight Throttle에서는 8개의 축과 128개의 버튼을 지원합니다. 모든 기능을 사용하기 위해서는 '''Configure vJoy'''를 이용해 8개의 축과 128개의 버튼을 지원하도록 설정하는 과정이 필요합니다.
 
 ====1. Configure vJoy를 열기====
-윈도우 버튼을 누른 뒤, 검색창에 '''Configure vJoy'''를 입력 한다면 '''Configure vJoy''' 앱을 쉽게 찾아낼 수 있을 것입니다. 제대로 Configure vJoy앱을 실행 했다면, 다음과 같은 화면을 보실 수 있습니다.
+윈도우 키를 누른 뒤, 검색창에 '''Configure vJoy'''를 입력 한다면 '''Configure vJoy'''앱을 쉽게 찾아낼 수 있을 것입니다. 제대로 Configure vJoy앱을 실행 했다면, 다음과 같은 화면을 보실 수 있습니다.
 
 [[https://user-images.githubusercontent.com/32453112/73580635-95c43300-44c9-11ea-9351-d5d374b49384.png]]
 
@@ -31,7 +31,7 @@ VJoy는 기본 설정에서 3개의 축과 30개의 버튼만을 지원 합니�
 [[https://user-images.githubusercontent.com/32453112/73580822-5fd37e80-44ca-11ea-8a4f-09ef0f40c86e.png]]
 
 ====3. 128개의 버튼을 사용하도록 설정====
-'''Number of buttons''' 안에 있는 숫자 박스의 내용을 최댓값인 128로 변경 해주세요. 숫자 박스의 내용을 128로 변경 했다면총 128개의 버튼이 활성화 되어 사용 가능하게 됩니다.
+'''Number of buttons''' 안에 있는 숫자 박스의 내용을 최댓값인 128로 변경 해주세요. 숫자 박스의 내용을 128로 변경 했다면 총 128개의 버튼이 활성화 되어 사용 가능하게 됩니다.
 
 [[https://user-images.githubusercontent.com/32453112/73580833-6a8e1380-44ca-11ea-8543-6d49d23a96a1.png]]
 
@@ -55,7 +55,7 @@ VFT Flight Throttle에서 보내는 데이터를 수신해 PC에 적용하기 �
 
 [[https://user-images.githubusercontent.com/32453112/73582311-f8203200-44cf-11ea-9c6a-ce570848f600.png]]
 
-이제 다시 휴대폰이나 태블릿에 설치된 VFT Flight Throttle 앱으로 돌아가서, 네트워크 설정 페이지에 들어 가보면 활성화된 디바이스 하나를 확인 하실 수 있을 것 입니다. 활성회된 디바이스를 눌러 VFT Flight Throttle 앱과 VFT Device Server를 연결 하면 모든 설정이 완료된 것 입니다! 🎉 
+이제 다시 휴대폰이나 태블릿에 설치된 VFT Flight Throttle 앱으로 돌아가서, 네트워크 설정 페이지에 들어 가보면 활성화된 디바이스 하나를 확인 하실 수 있을 것 입니다. 활성화된 디바이스를 눌러 VFT Flight Throttle 앱과 VFT Device Server를 연결 하면 모든 설정이 완료된 것 입니다! :tada: 
 
 ===4. 선택: 정상적으로 입력이 전달되는지 확인하기===
 윈도우 키를 누르고 '''Monitor vJoy'''를 타이핑해 '''Monitor vJoy'''앱을 찾을 수 있습니다. '''Monitor vJoy는 vJoy'''드라이버의 상태를 보여주는 앱으로, VFT Flight Throttle 앱에서 여러 버튼과 슬라이더를 조작 해보며 정상적인 입력이 들어가는지 확인 해볼 수 있습니다.
