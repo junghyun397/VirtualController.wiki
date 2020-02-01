@@ -21,7 +21,7 @@ vJoy는 Windows용 가상 조이스틱 드라이버 입니다. VFT Flight Thrott
 VJoy는 기본 설정에서 3개의 축과 30개의 버튼만을 지원 합니다. 하지만 VFT Flight Throttle에서는 8개의 축과 128개의 버튼을 지원합니다. 모든 기능을 사용하기 위해서는 Configure vJoy를 이용해 8개의 축과 128개의 버튼을 지원하도록 설정하는 과정이 필요합니다.
 
 ====1. Configure vJoy를 열기====
-윈도우 버튼을 누른 뒤, 검색창에 vJoyConfig를 입력 한다면 Configure vJoy 앱을 쉽게 찾아낼 수 있을 것입니다. 제대로 Configure vJoy앱을 실행 했다면, 다음과 같은 화면을 보실 수 있습니다.
+윈도우 버튼을 누른 뒤, 검색창에 Configure vJoy를 입력 한다면 Configure vJoy 앱을 쉽게 찾아낼 수 있을 것입니다. 제대로 Configure vJoy앱을 실행 했다면, 다음과 같은 화면을 보실 수 있습니다.
 
 [[https://user-images.githubusercontent.com/32453112/73580635-95c43300-44c9-11ea-9351-d5d374b49384.png]]
 
