@@ -2,39 +2,70 @@
 Unfortunately, Currently English is not support in step-by-step page
 
 ==KOR 따라 해보세요: VFT를 설치하는 방법==
-현재 VFT는 안드로이드 기기와 윈도우만을 지원합니다. 여러분의 모바일 기기에 VFT Flight Throttle 앱을 먼저 설치 해주세요. 플레이 스토어에서 앱을 설치 하거나 릴리스 페이지에서 APK파일을 다운로드 받아 설치 할 수 있습니다. 모바일 기기에 VFT를 설치한 뒤 다음 과정을 진행해 주세요. :P
+현재 VFT는 안드로이드 기기와 윈도우만을 지원합니다. 여러분의 모바일 기기에 VFT Flight Throttle 앱을 먼저 설치 해주세요. 플레이 스토어에서 앱을 설치 하거나 [[https://github.com/junghyun397/VirtualThrottle/releases|릴리스]] 페이지에서 APK파일을 다운로드 받아 설치 할 수 있습니다. 모바일 기기에 VFT를 설치한 뒤 다음 과정을 진행해 주세요. :P
 
-===1. VJoy 다운로드 및 설치하기===
-작성 중...
+설치 및 실행은 크게 네가지 과정을 거칩니다:
 
-===2. 권장: VJoy 설정 변경하기===
-VJoy는 기본 설정에서 3개의 축과 30개의 버튼만을 지원 합니다. 하지만 VFT Flight Throttle에서는 8개의 축과 128개의 버튼을 지원합니다. 모든 기능을 사용하기 위해서는 vJoyConfig를 이용해 8개의 축과 128개의 버튼을 지원하도록 설정하는 과정이 필요합니다.
-====1. vJoyConfig를 열기====
-윈도우 버튼을 누른 뒤, 검색창에 vJoyConfig를 입력 한다면 vJoyConfig 앱을 쉽게 찾아낼 수 있을 것입니다.
+# vJoy 설치
+# vJoy 설정 (옵션, 권장)
+# VFT Device Server 다운로드 및 실행
+# 모든것이 정상적인지 확인 (옵션)
+
+설치 및 실행 과정은 PC가 재부팅 되는 시간을 제외하면 일반적인 경우 약 3분 정도 걸릴 것입니다.
+
+
+===1. vJoy 다운로드 및 설치하기===
+vJoy는 Windows용 가상 조이스틱 드라이버 입니다. VFT Flight Throttle 은 vJoy의 가상 조이스틱 드라이버를 이용해 작동 하므로, VFT Flight Throttle을 이용하기 위해서는 vJoy를 설치할 필요가 있습니다. [[http://vjoystick.sourceforge.net/site/index.php/download-a-install/download]]에 들어가서 자신의 OS버전에 맞는 vJoy를 다운받고 설치해 주세요. 설치 과정에서 설치 옵션을 변경하지 않는 것을 추천합니다.
+
+===2. 권장: vJoy 설정 변경하기===
+VJoy는 기본 설정에서 3개의 축과 30개의 버튼만을 지원 합니다. 하지만 VFT Flight Throttle에서는 8개의 축과 128개의 버튼을 지원합니다. 모든 기능을 사용하기 위해서는 Configure vJoy를 이용해 8개의 축과 128개의 버튼을 지원하도록 설정하는 과정이 필요합니다.
+
+====1. Configure vJoy를 열기====
+윈도우 버튼을 누른 뒤, 검색창에 vJoyConfig를 입력 한다면 Configure vJoy 앱을 쉽게 찾아낼 수 있을 것입니다. 제대로 Configure vJoy앱을 실행 했다면, 다음과 같은 화면을 보실 수 있습니다.
+
+[[https://user-images.githubusercontent.com/32453112/73580635-95c43300-44c9-11ea-9351-d5d374b49384.png]]
+
 ====2. 8개의 축을 사용하도록 설정====
-작성 중...
+오른쪽에 보이는 Axes의 모든 박스를 선택해 주세요. 모든 박스를 선택 했다면 총 8개의 축이 활성화 되어 사용 가능하게 됩니다.
+
+[[https://user-images.githubusercontent.com/32453112/73580822-5fd37e80-44ca-11ea-8a4f-09ef0f40c86e.png]]
+
 ====3. 128개의 버튼을 사용하도록 설정====
-작성 중...
+"Number of buttons" 안에 있는 숫자 박스의 내용을 최댓값인 128로 변경 해주세요. 숫자 박스의 내용을 128로 변경 했다면총 128개의 버튼이 활성화 됭 사용 가능하게 됩니다.
+
+[[https://user-images.githubusercontent.com/32453112/73580833-6a8e1380-44ca-11ea-8543-6d49d23a96a1.png]]
+
 ====4. PC를 재부팅해서 설정 저장====
-작성 중...
+하단에 보이는 "Apply"버튼을 누르면 설정이 적용됩니다. 잠시 프로그램 응답 없음이 떠도 걱정하지 마세요. 약 10~20초 이내에 재부팅 여부를 묻는 창이 나오며, 이 창에서 즉시 재부팅을 선택해 PC를 재부팅 하면 설정이 적용 됩니다.
+
+[[https://user-images.githubusercontent.com/32453112/73580847-78439900-44ca-11ea-89bc-4a17b510ed96.png]]
 
 ===3. VFT Device Server 다운로드 및 실행하기===
-작성 중...
+VFT Flight Throttle에서 보내는 데이터를 수신해 PC 에 적용하기 위해서는 VFT Device Server를 다운받은 뒤 실행해야 합니다. 
+
 ====1. VFT Device Server를 다운로드====
-작성 중...
+[[https://github.com/junghyun397/VirtualThrottle/releases|릴리스]] 페이지에 들어가 Assets를 클릭 한 뒤 vft-device-server-windows-0.1.0a.zip를 클릭해 다운받으면 윈도우용 VFT Device Server를 다운받을 수 있습니다.
+
 ====2. VFT Device Server 압축 해제====
-작성 중...
+다운로드 받은 vft-device-server-windows-0.1.0a.zip을 적절한 위치에 압축해제 해주세요. 컴퓨터에 설치되는 앱이 아니기 때문에, 새로 부팅 할 때마다 수동으로 실행 시켜줘야 합니다.
+
 ====3. VFT Device Server 실행====
-작성 중...
+압축 해제된 폴더 안에 vft_device_server_windows.exe를 더블클릭해 VFT Device Server를 실행 합니다. Windows Defender 방화벽 경고 화면이 나온다면, 연결 허용을 선택해 주세요. 연결을 허용하지 않을 경우 VFT Device Server가 정상적으로 동작하지 않습니다.
+정상적으로 VFT Device Server 앱을 실행 했다면, 다음과 같은 화면을 보실 수 있습니다.
+
+[[https://user-images.githubusercontent.com/32453112/73582311-f8203200-44cf-11ea-9c6a-ce570848f600.png]]
+
+이제 다시 휴대폰이나 태블릿에 설치된 VFT Flight Throttle 앱으로 돌아가서, 네트워크 설정 페이지에 들어 가보면 활성화된 디바이스 하나를 확인 하실 수 있을 것 입니다. 활성회된 디바이스를 눌러 VFT Flight Throttle 앱과 VFT Device Server를 연결 하면 모든 설정이 완료된 것 입니다! 🎉 
 
 ===4. 선택: 정상적으로 입력이 전달되는지 확인하기===
-작성 중...
-====1. vJoyMonitor 실행====
-작성 중...
-====2. 입력이 정상적으로 전달되는지 확인====
-작성 중...
+윈도우 키를 누르고 Monitor vJoy를 타이핑해 Monitor vJoy앱을 찾을 수 있습니다. Monitor vJoy는 vJoy드라이버의 상태를 보여주는 앱으로, VFT Flight Throttle 앱에서 여러 버튼과 슬라이더를 조작 해보며 정상적인 입력이 들어가는지 확인 해볼 수 있습니다.
+
 
 ===문제 해결하기===
 설치 과정에서 발생할 수 있는 제가 예상할 수 있는 일반적인 문제들의 해결책 몇 가지를 정리해 봤습니다. 아래 목록에 존재하지 않는 예외적인 문제가 발생 했다면, junghyun397@gmail.com으로 이메일을 보내 주시면 문제 해결에 도움을 드리겠습니다.
+
 ====1. 조이스틱 인식이 되지 않습니다.====
-2번 과정에서 변경한 설정이 문제가 될 수 있습니다. 2번 설정으로 돌아가서 "기본으로 되돌리기"버튼을 눌러주세요. 이 과정을 수행할 경우 VFT는 3개의 축과 30개의 버튼만을 지원하게 되지만, 대부분의 호환성 문제를 해결 할 수 있을 것입니다.
+2번 과정에서 변경한 설정이 문제가 될 수 있습니다. 2번 설정으로 돌아가서 "Reset All"버튼을 눌러주세요. 이 과정을 수행할 경우 VFT는 3개의 축과 30개의 버튼만을 지원하게 되지만, 대부분의 호환성 문제를 해결 할 수 있을 것입니다.
+
+====2. VFT Device Server를 실행 했지만, 목록에서 보이지 않습니다.====
+휴대전화나 태블릿이 컴퓨터와 동일한 네트워크(동일한 공유기)에 있는지 확인해 주세요. VFT Flight Throttle은 LAN 환경에서 내부 IP들을 스캔해서 VFT Device Server가 실행되고 있는 PC 찾아 냅니다.
