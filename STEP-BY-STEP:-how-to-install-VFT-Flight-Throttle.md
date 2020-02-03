@@ -1,4 +1,4 @@
-# ENG STEP-BY-STEP: how to install VFT
+# ENG STEP BY STEP: how to install VFT Flight Throttle
 WIP
 
 # KOR 따라 해보세요: VFT를 설치하는 방법
