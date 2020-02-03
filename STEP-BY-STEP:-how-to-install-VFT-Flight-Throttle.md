@@ -1,5 +1,5 @@
 # ENG STEP-BY-STEP: how to install VFT
-Unfortunately, Currently English is not support in step-by-step page
+WIP
 
 # KOR 따라 해보세요: VFT를 설치하는 방법
 현재 VFT는 안드로이드 기기와 윈도우만을 지원합니다. 여러분의 모바일 기기에 VFT Flight Throttle 앱을 먼저 설치 해주세요. 플레이 스토어에서 앱을 설치 하거나 [https://github.com/junghyun397/VirtualThrottle/releases 릴리스] 페이지에서 APK파일을 다운로드 받아 설치 할 수 있습니다. 모바일 기기에 VFT를 설치한 뒤 다음 과정을 진행해 주세요. :P
