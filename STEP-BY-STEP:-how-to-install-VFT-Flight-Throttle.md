@@ -1,15 +1,85 @@
 # ENG STEP BY STEP: how to install VFT Flight Throttle
-WIP
+Currently VFT only supports Android devices and Windows. Please install VFT Flight Throttle app on your mobile device first. You can install the app from the Play Store or download the APK file from the [release](https://github.com/junghyun397/VirtualThrottle/releases) page. Please install VFT on your mobile device before proceeding. :P
+
+Installation and running are four major steps:
+* Install vJoy
+* Configure vJoy (Optional, Recommended)
+* Download and run VFT Device Server
+* Make sure everything is normal (Optional)
+
+The installation and launch process will normally take about 3 minutes except when the PC is rebooted.
+
+## 1. Download and install vJoy
+vJoy is a virtual joystick driver for Windows. VFT Flight Throttle works with vJoy's virtual joystick driver, so you need to install vJoy to use VFT Flight Throttle.
+Go to the [[http://vjoystick.sourceforge.net/site/index.php/download-a-install/download]] link and download and install vJoy for your OS version. It is recommended that you do not change the installation options during installation.
+
+## Possible problem: No further progress.
+During the vJoy installation process, the screen below may not proceed anymore. This is a bug in vJoy itself, which means that vJoy and its components are already installed and ready for use. You can ignore the vJoy installation window and proceed directly to step 2 or 3.
+
+[[https://user-images.githubusercontent.com/32453112/73591841-18370c00-4537-11ea-9402-520f250b96ed.png]]
+
+## 2. Recommended: Change vJoy Settings
+VJoy only supports 3 axes and 30 buttons by default. However, VFT Flight Throttle supports 8 axes and 128 buttons. To use all the functions, you need to configure 8 axes and 128 buttons using ```Configure vJoy```.
+
+### 1. OPen Configure vJoy
+You can easily find the ```Configure vJoy``` app by pressing the Windows key and typing ```Configure vJoy``` into the search box. If you run the ```Configure vJoy``` app properly, you will see the following screen.
+
+[[https://user-images.githubusercontent.com/32453112/73580635-95c43300-44c9-11ea-9351-d5d374b49384.png]]
+
+### 2. Enable 8 axes
+Check all the boxes in Axes shown on the right. If all boxes are checked, a total of 8 axes will be activated and available.
+
+[[https://user-images.githubusercontent.com/32453112/73580822-5fd37e80-44ca-11ea-8a4f-09ef0f40c86e.png]]
+
+### 3. Enable 128 buttons
+Change the contents of the number box inside the Number of buttons to the maximum value of 128. If you change the contents of the number box to 128, a total of 128 buttons will be activated.
+
+[[https://user-images.githubusercontent.com/32453112/73580833-6a8e1380-44ca-11ea-8543-6d49d23a96a1.png]]
+
+### 4. Reboot your PC to save settings
+Press the ```Apply``` button on the bottom to apply the changed settings. Don't worry if the program stops responding for a while. A window will appear asking if you want to reboot within about 10 ~ 20 seconds. If you select Reboot immediately to reboot the PC, the settings will take effect.
+
+[[https://user-images.githubusercontent.com/32453112/73580847-78439900-44ca-11ea-89bc-4a17b510ed96.png]]
+
+### 1. Download and run VFT Device Server
+You can download the VFT Device Server for Windows by going to the release page, clicking on Assets and clicking vft-device-server-windows-0.2.0b.zip to download it.
+
+### 2. Extract VFT Device Server
+Extract downloaded ```vft-device-server-windows-0.1.0a.zip``` to the appropriate location. Since this is not an app installed on your PC, you have to run it manually every time you boot.
+
+### 3. Run VFT Device Server
+Double click ```vft_device_server_windows.exe``` in the extracted folder to launch the VFT Device Server. If you receive a Windows Defender Firewall warning screen, select Allow the connection. If you do not allow the connection, the VFT Device Server will not work properly.
+If you run the VFT Device Server app normally, you will see the following screen.
+
+[[https://user-images.githubusercontent.com/32453112/73582311-f8203200-44cf-11ea-9c6a-ce570848f600.png]]
+
+Now you can go back to the VFT Flight Throttle app on your phone or tablet and go network settings page to see one of your enabled device server. Tap on an active device to connect the VFT Flight Throttle app to the VFT Device Server and you are all set! :tada:
+
+## 4. Verify that input is feeding normally
+You can find the ```Monitor vJoy``` app by pressing the Windows key and typing ```Monitor vJoy```. ```Monitor vJoy``` is an app that shows the status of the vJoy driver. You can check various inputs by operating various buttons and sliders in the VFT Flight Throttle app.
+
+
+## 5. TroubleShooting
+Here are some solutions to some of the common problems I can predict during the installation. If you have an exceptional problem that is not listed below, please email junghyun397@gmail.com and i will be happy to assist you.
+
+
+### 1. Joystick is not recognized.
+The setting you changed in step 2 may be an issue. Go back to step 2 and press the ```Reset All``` button. If you do this, the VFT will only support 3 axes and 30 buttons, but you will be able to solve most compatibility issues.
+
+### 2. I ran the VFT Device Server, but I can't see it in the list.
+Please make sure your phone or tablet is on the same network as your computer (same router). VFT Flight Throttle scans the internal IPs in the LAN to find the PC running the VFT Device Server. If your phone or tablet is connected to a mobile network (3G, 4G, 5G, etc.) or connected to a computer and other router, the VFT will not work properly.
+
+----------
 
 # KOR 따라 해보세요: VFT를 설치하는 방법
-현재 VFT는 안드로이드 기기와 윈도우만을 지원합니다. 여러분의 모바일 기기에 VFT Flight Throttle 앱을 먼저 설치 해주세요. 플레이 스토어에서 앱을 설치 하거나 [https://github.com/junghyun397/VirtualThrottle/releases 릴리스] 페이지에서 APK파일을 다운로드 받아 설치 할 수 있습니다. 모바일 기기에 VFT를 설치한 뒤 다음 과정을 진행해 주세요. :P
+현재 VFT는 안드로이드 기기와 윈도우만을 지원합니다. 여러분의 모바일 기기에 VFT Flight Throttle 앱을 먼저 설치 해주세요. 플레이 스토어에서 앱을 설치 하거나 [릴리스](https://github.com/junghyun397/VirtualThrottle/releases) 페이지에서 APK파일을 다운로드 받아 설치 할 수 있습니다. 모바일 기기에 VFT를 설치한 뒤 다음 과정을 진행해 주세요. :P
 
 설치 및 실행은 크게 네가지 과정을 거칩니다:
 
 * vJoy 설치
 * vJoy 설정 (옵션, 권장)
 * VFT Device Server 다운로드 및 실행
-* 모든것이 정상적인지 확인 (옵션)
+* 모든 것이 정상적인지 확인 (옵션)
 
 설치 및 실행 과정은 PC가 재부팅 되는 시간을 제외하면 일반적인 경우 약 3분 정도 걸릴 것입니다.
 
