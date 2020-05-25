@@ -42,10 +42,10 @@ Press the ```Apply``` button on the bottom to apply the changed settings. Don't 
 [[https://user-images.githubusercontent.com/32453112/73580847-78439900-44ca-11ea-89bc-4a17b510ed96.png]]
 
 ### 1. Download and run VFT Device Server
-You can download the VFT Device Server for Windows by going to the release page, clicking on Assets and clicking vft-device-server-windows-0.2.0b.zip to download it.
+You can download the VFT Device Server for Windows by going to the release page, clicking on Assets and clicking vft-device-server-windows-x.x.x.zip to download it.
 
 ### 2. Extract VFT Device Server
-Extract downloaded ```vft-device-server-windows-0.1.0a.zip``` to the appropriate location. Since this is not an app installed on your PC, you have to run it manually every time you boot.
+Extract downloaded ```vft-device-server-windows-x.x.x.zip``` to the appropriate location. Since this is not an app installed on your PC, you have to run it manually every time you boot.
 
 ### 3. Run VFT Device Server
 Double click ```vft_device_server_windows.exe``` in the extracted folder to launch the VFT Device Server. If you receive a Windows Defender Firewall warning screen, select Allow the connection. If you do not allow the connection, the VFT Device Server will not work properly.
@@ -119,10 +119,10 @@ VJoy는 기본 설정에서 3개의 축과 30개의 버튼만을 지원 합니�
 VFT Flight Throttle에서 보내는 데이터를 수신해 PC에 적용하기 위해서는 vJoy가상 조이스틱 드라이버에 VFT Flight Throttle 앱이 생성한 입력을 전달하는 VFT Device Server를 다운로드 받은 뒤 실행해야 합니다. 
 
 ### 1. VFT Device Server를 다운로드
-[https://github.com/junghyun397/VirtualThrottle/releases 릴리스] 페이지에 들어가 '''Assets'''를 클릭 한 뒤 '''vft-device-server-windows-0.1.0a.zip'''를 클릭해 다운로드 받으면 윈도우용 VFT Device Server를 내려받을 수 있습니다.
+[https://github.com/junghyun397/VirtualThrottle/releases 릴리스] 페이지에 들어가 '''Assets'''를 클릭 한 뒤 '''vft-device-server-windows-x.x.x.zip'''를 클릭해 다운로드 받으면 윈도우용 VFT Device Server를 내려받을 수 있습니다.
 
 ### 2. VFT Device Server 압축 해제
-다운로드 받은 '''vft-device-server-windows-0.1.0a.zip'''을 적절한 위치에 압축 해제 해주세요. PC에 설치되는 앱이 아니기 때문에, 새로 부팅 할 때마다 수동으로 실행 시켜줘야 합니다.
+다운로드 받은 '''vft-device-server-windows-x.x.x.zip'''을 적절한 위치에 압축 해제 해주세요. PC에 설치되는 앱이 아니기 때문에, 새로 부팅 할 때마다 수동으로 실행 시켜줘야 합니다.
 
 ### 3. VFT Device Server 실행
 압축 해제된 폴더 안에 '''vft_device_server_windows.exe'''를 더블 클릭해 VFT Device Server를 실행 합니다. Windows Defender 방화벽 경고 화면이 나온다면, 연결 허용을 선택해 주세요. 연결을 허용하지 않을 경우 VFT Device Server가 정상적으로 동작하지 않습니다.
